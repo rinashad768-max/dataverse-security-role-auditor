@@ -1,0 +1,7 @@
+{
+  "no_direct_sysadmin": true,
+  "least_privilege": true,
+  "field_security_profiles": true,
+  "team_based_access": true,
+  "quarterly_review": true
+}
